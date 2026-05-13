@@ -1,0 +1,3 @@
+testName,email,password,expected
+Valid login,amish2785@gmail.com,Amish@1234,success
+Invalid login,amish@gmail.com,Amish@1234,failure

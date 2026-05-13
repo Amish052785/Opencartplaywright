@@ -1,0 +1,13 @@
+Error occured while entering "Email Address": Error: locator.fill: Test ended.
+Call log:
+  - waiting for getByPlaceholder('E-Mail Address')
+    - waiting for" https://naveenautomationlabs.com/opencart/index.php?route=account/login" navigation to finish...
+
+Error occured while entering "Email Password": Error: locator.fill: Test ended.
+Call log:
+  - waiting for getByPlaceholder('Password')
+
+Error occured while clicking "Login" Button: Error: locator.click: Test ended.
+Call log:
+  - waiting for locator('input[type="submit"]')
+

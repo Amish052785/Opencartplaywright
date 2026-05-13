@@ -1,0 +1,4 @@
+Error occured while entering "Email Password": Error: locator.fill: Test ended.
+Call log:
+  - waiting for locator('input-password')
+

@@ -1,0 +1,6 @@
+Error occured while entering "Email Password": Error: locator.fill: Test ended.
+Call log:
+  - waiting for locator('input-password')
+    2 × waiting for" https://naveenautomationlabs.com/opencart/index.php?route=account/login" navigation to finish...
+      - navigated to "https://naveenautomationlabs.com/opencart/index.php?route=account/login"
+

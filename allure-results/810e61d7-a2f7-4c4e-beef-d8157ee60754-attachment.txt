@@ -1,0 +1,4 @@
+Error occured while clicking "My Account": Error: locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for locator('.caret')
+

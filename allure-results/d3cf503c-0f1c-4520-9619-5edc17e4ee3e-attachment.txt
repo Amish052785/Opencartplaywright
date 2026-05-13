@@ -1,0 +1,7 @@
+{
+  testName: 'Invalid login',
+  email: 'amish@test.com',
+  password: 'Amish@',
+  expected: 'failure'
+}
+amish@test.com Amish@

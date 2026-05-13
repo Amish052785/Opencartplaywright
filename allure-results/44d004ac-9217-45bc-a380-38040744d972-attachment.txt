@@ -1,0 +1,19 @@
+{
+  testName: 'Valid login',
+  email: 'amish@test.com',
+  password: 'Amish@1234',
+  expected: 'success'
+}
+amish@test.com Amish@1234
+Error on My Account page visibility: Error: locator.isVisible: Error: strict mode violation: getByRole('link', { name: 'Account' }) resolved to 7 elements:
+    1) <a title="My Account" data-toggle="dropdown" class="dropdown-toggle" href="https://naveenautomationlabs.com/opencart/index.php?route=account/account">…</a> aka getByRole('link', { name: ' My Account' })
+    2) <a href="https://naveenautomationlabs.com/opencart/index.php?route=account/account">Account</a> aka getByRole('link', { name: 'Account', exact: true })
+    3) <a href="https://naveenautomationlabs.com/opencart/index.php?route=account/edit">Edit your account information</a> aka getByRole('link', { name: 'Edit your account information' })
+    4) <a href="https://naveenautomationlabs.com/opencart/index.php?route=account/affiliate/add">Register for an affiliate account</a> aka getByRole('link', { name: 'Register for an affiliate' })
+    5) <a class="list-group-item" href="https://naveenautomationlabs.com/opencart/index.php?route=account/account">My Account</a> aka locator('#column-right').getByRole('link', { name: 'My Account' })
+    6) <a class="list-group-item" href="https://naveenautomationlabs.com/opencart/index.php?route=account/edit">Edit Account</a> aka getByRole('link', { name: 'Edit Account' })
+    7) <a href="https://naveenautomationlabs.com/opencart/index.php?route=account/account">My Account</a> aka getByRole('contentinfo').getByRole('link', { name: 'My Account' })
+
+Call log:
+    - checking visibility of getByRole('link', { name: 'Account' })
+
